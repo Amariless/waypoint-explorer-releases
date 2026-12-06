@@ -84,7 +84,9 @@
 
 ## Download
 
-Waypoint Explorer runs on 64-bit Linux with GTK 4.10 or newer. It's made for KDE Plasma but works on any desktop. The interface is in Spanish for now.
+Waypoint Explorer runs on 64-bit Linux with GTK 4.12 or newer and glibc 2.39 or newer. That covers Arch and its derivatives, Ubuntu 24.04 or later, Linux Mint 22, Debian 13, Fedora 40 or later and openSUSE Tumbleweed. Older releases such as Ubuntu 22.04 or Debian 12 can't run it.
+
+It's made for KDE Plasma but works on any desktop. The interface is available in Spanish, English, Portuguese, French and German.
 
 1. [Download the .tar.gz](https://github.com/Amariless/waypoint-explorer-releases/releases/latest/download/waypoint-explorer-linux-x86_64.tar.gz).
 2. Extract it and run the installer:
@@ -99,7 +101,11 @@ It doesn't ask for an administrator password: it installs into your home folder 
 
 To uninstall it, run `./desinstalar.sh` from the same folder. Your notes, bookmarks and preferences stay in `~/.local/share/waypoint-explorer` in case you come back.
 
-To update, use *Preferences → System → Check for updates*. It downloads the new version and restarts by itself.
+When there's a new version, Waypoint shows a notice with an **Install and restart** button. To find out, the app asks GitHub; you can turn this off in *Preferences → System → Notify me when a new version is available*. You can also look for updates by hand in *Preferences → System → Check for updates*, or from a terminal:
+
+```bash
+waypoint-explorer --update
+```
 
 <details>
 <summary><b>Optional programs for extra features</b></summary>
@@ -120,9 +126,17 @@ On Arch and its derivatives you can install all of them with:
 sudo pacman -S p7zip ffmpeg ffmpegthumbnailer imagemagick librsvg libavif exiv2 poppler
 ```
 
-It's built on CachyOS (Arch), so it may not start on very old distributions.
-
 </details>
+
+## Source code
+
+The source code is open. [Download the source (.tar.gz)](https://github.com/Amariless/waypoint-explorer-releases/releases/latest/download/waypoint-explorer-source.tar.gz). It's a snapshot of the code behind each release, without the development history, and its `README.md` explains how to build it.
+
+GitHub adds its own "Source code" links to every release in this repository. Ignore those: they only contain this page. The real source is the file above.
+
+## License
+
+Waypoint Explorer is free and open source, released under the MIT license. You can use it, change it and share it. If you fork it or reuse part of its code, keep the copyright notice and give visible credit to Waypoint Explorer by Amariless, with a link to this page. The full text comes with both downloads, in the `LICENSE` and `CREDITOS.md` files.
 
 ## Feedback
 
@@ -136,4 +150,4 @@ Found a bug, have an idea or just want to say something? Each button opens a sho
 
 ---
 
-<sub>This repository only hosts the program; the source code is private.</sub>
+<sub>This repository hosts the downloads. The source code comes as a package with every release.</sub>
