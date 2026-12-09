@@ -55,8 +55,11 @@
 
 - Tabs you can drag out into their own window, and a split view with two panes.
 - A path bar where you can type or paste any address.
-- Search by name or by content, ignoring case and accents, with wildcards like `*.png`.
+- Search by name or by content, ignoring case and accents, with wildcards like `*.png`. If nothing matches because of a typo, it shows the names that are close.
+- Keyboard shortcuts you can change.
 - Quick preview with the space bar.
+- In Git projects, marks for modified, new, staged, conflicted and ignored files, plus the current branch. It only reads: nothing in the project is changed, and a project cannot run programs just by being opened.
+- A command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>) with every action, and "Go to folder" (<kbd>Ctrl</kbd>+<kbd>P</kbd>) with your most used folders first.
 - Set it as your default file manager. In KDE Plasma it also takes over <kbd>Meta</kbd>+<kbd>E</kbd>, and "Show in folder" from your browser, Discord or Steam opens a tab in Waypoint.
 
 </details>
@@ -67,6 +70,8 @@
 
 - Copy, move and drag with a progress bar and a cancel button.
 - A real trash bin with restore, batch renaming and undo.
+- Paste a copied image or text straight into a folder as a new file.
+- Put the selected files into a new folder in one step, or send them to the other pane of the split view.
 - Open archives (zip, 7z, tar and more) as if they were folders.
 - Thumbnails for photos, videos, album covers and Blender files, including AVIF, HEIC and camera RAW.
 
